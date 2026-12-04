@@ -76,6 +76,12 @@ const projects = [
                 icon: "door-open"
             },
             {
+                title: "초롱마을 돋보기 탐정단",
+                description: "초롱마을을 돌아다니며 마을 사람들과 대화하고 소문 속 진실을 찾아내는 픽셀 탐정 게임.",
+                link: "https://chorong-detective.vercel.app/",
+                icon: "search"
+            },
+            {
                 title: "쌓기나무 짝 퀴즈",
                 description: "쌓기나무를 돌려 보며 위, 앞, 옆에서 본 모양을 맞히는 퀴즈.",
                 link: "https://claude.ai/artifact/8896R84LT1c17JAte6WkgC",
