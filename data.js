@@ -6,48 +6,6 @@
 
 const projects = [
     {
-        category: "자료 모음",
-        icon: "library",
-        items: [
-            {
-                title: "내가 만든 도구 모음",
-                description: "업무와 수업에서 불편했던 일을 AI에게 설명해 만든 웹앱 15개를 평가, 업무, 수업, 학급 생활로 나눠 모은 페이지.",
-                link: "https://tool-hub-alpha-two.vercel.app/",
-                icon: "layout-grid"
-            },
-            {
-                title: "AI-ON 교과연구회 수업용 자료",
-                description: "AI-ON 교과연구회가 바이브 코딩으로 만든 수업용 웹앱 모음.",
-                link: "https://aion-class-alpha.vercel.app/",
-                icon: "book-open"
-            },
-            {
-                title: "AI-ON 교과연구회 업무용 자료",
-                description: "학급 운영, 평가, 학교 업무에 쓰는 연구회 제작 웹앱 모음.",
-                link: "https://aion-work.vercel.app/",
-                icon: "briefcase"
-            },
-            {
-                title: "AI, 디지털 도구 소개",
-                description: "연구회가 자료를 만들 때 쓴 AI 도구와 바이브 코딩 방법, 배포와 공유 방법 안내.",
-                link: "https://aion-ai-tools.vercel.app/",
-                icon: "wrench"
-            },
-            {
-                title: "AI교무실 자료실",
-                description: "가정통신문 작성 등 반복되는 학교 업무를 줄이는 클로드 스킬과 웹 도구를 내려받는 자료실.",
-                link: "https://ai-gyomusil.vercel.app/",
-                icon: "folder-open"
-            },
-            {
-                title: "연구회 홈페이지",
-                description: "Antigravity로 제작한 AI-ON 교과연구회 공식 홈페이지.",
-                link: "https://aionweb-xi.vercel.app/",
-                icon: "home"
-            }
-        ]
-    },
-    {
         category: "Cursor/Antigravity/Claude",
         icon: "zap",
         items: [
